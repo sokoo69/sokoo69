@@ -6,8 +6,8 @@
 <br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=sokoo69&label=Profile%20Views&color=7c3aed&style=flat-square)](https://github.com/sokoo69)
-[![Portfolio](https://img.shields.io/badge/Portfolio-saykot.dev-7c3aed?style=flat-square&logo=firefox&logoColor=white)](https://saykot.dev)
-[![Email](https://img.shields.io/badge/Email-contact%40saykot.dev-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@saykot.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-saykot.dev-7c3aed?style=flat-square&logo=firefox&logoColor=white)](https://shawon-dev.vercel.app)
+[![Email](https://img.shields.io/badge/Email-contact%40saykot.dev-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shawon.saykot2023@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-green?style=flat-square&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Dhaka,Bangladesh)
 
 </div>
@@ -87,10 +87,10 @@ I'm a **Full-Stack Developer** from **Dhaka, Bangladesh 🇧🇩**, passionate a
 <a href="https://www.linkedin.com/in/saykot-biswas-shawon">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://saykot.dev">
+<a href="https://shawon-dev.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=firefox&logoColor=white"/>
 </a>
-<a href="mailto:contact@saykot.dev">
+<a href="mailto:shawon.saykot2023@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
